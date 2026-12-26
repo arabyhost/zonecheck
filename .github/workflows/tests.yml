@@ -1,0 +1,24 @@
+name: Tests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - name: Install the current release of V
+        run: |
+          curl -sSfL -o "$RUNNER_TEMP/v.zip" https://github.com/vlang/v/releases/latest/download/v_linux.zip
+          unzip -q "$RUNNER_TEMP/v.zip" -d "$RUNNER_TEMP"
+          echo "$RUNNER_TEMP/v" >> "$GITHUB_PATH"
+      - run: v version
+      - run: v fmt -verify .
+      - run: v vet .
+      - run: v test .
