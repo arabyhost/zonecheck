@@ -112,3 +112,7 @@ the line that caused it.
 
 Made by [ArabyHost](https://arabyhost.com/en/), a web host in Cairo. The code was written with the
 help of Claude, an AI model, and is tested as described above. MIT licence.
+
+## بالعربية
+
+وحدة V تقرأ نص ملف منطقة DNS وتجد أخطاءه قبل نشره، سطرًا سطرًا، مع جملة تقول كيف تصلحه. من [عربي هوست](https://arabyhost.com/domain-registration/)، لحجز الدومينات والاستضافة في مصر والعالم العربي.
